@@ -28,7 +28,7 @@
 
 ## BONUS FEATURES (FUTURE):
 
-##Followers: Read
+## Followers: Read
 * Users can view a list of their followers and who they are following.
 
 ## Likes: Create, Read, Delete
