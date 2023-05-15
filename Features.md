@@ -16,17 +16,20 @@
 * logged in users can delete their boards.
 
 ## Comments: Create, Read, Update, Delete
-* Logged in users can comment on their own and others' pins.
-* Users can view comments on a pin.
+* Logged in users can comment on their own and others pins.
+* Logged in users can view comments on a pin.
 * Logged in users can edit their own comments.
 * Logged in users can delete their own comments.
 
-## Follows: Create, Read, Delete
+## Follows: Create, Delete
 * Logged in users can follow other users.
-* Users can view a list of their followers and who they are following.
+
 * Logged in users can unfollow other users.
 
 ## BONUS FEATURES (FUTURE):
+
+##Followers: Read
+* Users can view a list of their followers and who they are following.
 
 ## Likes: Create, Read, Delete
 * Logged in users can 'like' pins.
