@@ -21,7 +21,7 @@
 * Logged in users can edit their own comments.
 * Logged in users can delete their own comments.
 
-## Follows: Create, Delete
+## Followers: Create, Delete
 * Logged in users can follow other users.
 
 * Logged in users can unfollow other users.
