@@ -64,10 +64,28 @@
   * when I update the board I want the current info to be populated and then I can be able to replace whatever field I like 
 
 * As a logged in user I want to be able to delete my board
-  * doing this means it wont be on the browse page either or anyones board
+  * doing this means it wont be on the browse page either or anyone's board
 
 
+***
+
+### Comments
+
+* As a logged in user I want to be able to create a comment under a specific pin
+  * The comment should now show up to everyone wherever the pin is at.
+  * I want to be able to leave multiple comments if I feel the need to
+
+* As a logged in user I want to be able to view mine and others comments that were left under a pin.
+
+* As a logged in user I want to be able to update my comment in case I had a typo error
+
+* As a logged in user I want to be able to delete my comment from a pin that I had commented on before
 
 
+***
 
+### Followers (Toggle)
 
+* As a logged in user I want to be able to follow others by a simple press of a button
+
+* As a logged in user I want to be able to unfollow others in case I get tired of them, all by a press of a button
